@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:44:34.524441+00:00",
+  "generated_at": "2026-12-18T03:41:56.003805+00:00",
   "schema_version": "https://github.com/openqc-io/algorithms-index/blob/main/schema.json",
   "taxonomy_version": "2.0",
   "total": 62,
@@ -44,8 +44,8 @@
       "name": "Job-Shop Scheduling (Annealing)",
       "description": "Solve job-shop scheduling via annealing with QUBO encoding. Each job has ordered tasks assigned to machines with durations. Minimizes makespan (latest completion time). Real-world operations research problem used in manufacturing, logistics, and project management. Based on Venturelli et al., Physical Review X (2015).",
       "repo": "openqc-io/algo-annealing-jobshop",
-      "commit_sha": "d1ecbebb73cf8f1c5d493969c2802324eaa48d89",
-      "version": "1.0.0",
+      "commit_sha": "930b0bf8ebb1b89375b15953856905b3eae71b4c",
+      "version": "1.0.1",
       "author": "openqc-team",
       "license": "Apache-2.0",
       "owner": "openqc",
@@ -89,7 +89,7 @@
           },
           "num_reads": {
             "type": "number",
-            "description": "Number of annealing samples (default 2000)"
+            "description": "Number of annealing samples (default 1000)"
           }
         }
       },
